@@ -4,15 +4,15 @@ A desktop resource browser, previewer and recovery utility for Windows, develope
 
 ![Succubus desktop interface](images/succubus.png)
 
-Explore images, sprites, audio, video and other resources from local projects you own or are authorized to access. Browse ordinary files directly, or recover supported project resources to a separate location. Original files are preserved.
+Explore images, sprites, audio, video and other resources from local projects you own or are authorized to access. Browse ordinary files directly, or recover supported project resources to a separate location. Project originals are protected. Local file management actions are explicit and confirmed where required.
 
 ## Download
 
-**[Download Succubus 0.37.0 Beta for Windows x64 (ZIP)](https://github.com/cwbdado/Succubus/releases/download/v0.37.0/Succubus-0.37.0-Windows-x64.zip)**
+**[Download Succubus 0.39.0 Beta for Windows x64 (ZIP)](https://github.com/cwbdado/Succubus/releases/download/v0.39.0/Succubus-0.39.0-Windows-x64.zip)**
 
 Extract the ZIP and run the installer. See [all releases](https://github.com/cwbdado/Succubus/releases).
 
-**[Linux x86-64 experimental test package (Wine)](https://github.com/cwbdado/Succubus/releases/download/v0.37.0/Succubus-0.37.0-Linux-Wine-x64-experimental.zip)**
+**[Linux x86-64 experimental test package (Wine)](https://github.com/cwbdado/Succubus/releases/download/v0.39.0/Succubus-0.39.0-Linux-Wine-x64-experimental.zip)**
 
 This is the Windows application plus a Wine launcher, not a native Linux edition. Actual Wine execution has not been verified. Read README-LINUX.txt inside the ZIP to prepare 64-bit Wine and .NET Framework 4.8 in a dedicated prefix before launching. For testers only.
 
@@ -26,9 +26,10 @@ The installer is unsigned. Check the SHA-256 digest on the release page and do n
 ## Features
 
 - Context-aware categories, search, filters and thumbnails.
-- Improved project detection and an explicit selector when multiple real projects are found.
-- Read-only browsing of ordinary files without an unnecessary extraction step.
+- Project detection through up to eight levels of nested folders, with a project selector when more than one project is found and bounded scanning.
+- Browse ordinary files directly without an unnecessary extraction step. Double-click supported media to open Theater Mode.
 - Image previews, zoom and theater mode with filmstrip navigation. Audio and video have dedicated controls when the optional media engine is available.
+- Save As, Show in folder, Information and confirmed Recycle Bin deletion for supported local files and recovered copies. Original analyzed project files and archives cannot be deleted through these commands.
 - Local project library and folder shortcuts.
 - Selected or batch recovery to a separate destination for supported resources.
 - Multiple archive and resource types including standard Maker, Ren'Py RPA, WOLF/DXA, RGSS, Godot PCK, Unity asset bundles and Unreal PAK/IoStore. Compatibility varies by file format and version.

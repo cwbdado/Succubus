@@ -1,34 +1,28 @@
-# Succubus 0.37.0 Beta
+# Succubus 0.39.0 Beta
 
-This is a beta update to the first public Windows release.
+This update makes it easier to find and manage authorized resources.
 
 ## What's new
 
-- Smarter project detection: legitimate game structures are distinguished from unrelated runtime files.
-- A project selector appears when the selected folder contains multiple projects.
-- Advanced options are shown only in context.
-- Browse ordinary folders and files directly in a read-only library.
-- Theater mode now provides image zoom and audio/video playback controls with navigation.
-- An all-new About illustration and mascot introduction, with social and support links.
-- All nine interface languages retained.
+- Detect projects in nested folders up to eight levels deep, without treating every auxiliary file as a separate project.
+- Double-click supported gallery items to enter Theater Mode.
+- Save As, Show in folder, Information and Delete are available in Theater Mode and the gallery context menu.
+- Deletion is explicitly confirmed and limited to supported local files and recovered copies through the Windows Recycle Bin. Original analyzed project files and archives cannot be deleted using these commands.
+- Image zoom, audio/video navigation and all nine interface languages are retained.
 
-## Install on Windows
+## Windows x64
 
-1. Download Succubus-0.37.0-Windows-x64.zip.
-2. Extract the ZIP and launch Succubus-Setup-0.37.0-x64.exe.
-3. For audio/video playback, install VLC 3.0 x64 independently from the official VideoLAN website: https://www.videolan.org/vlc/.
+Download Succubus-0.39.0-Windows-x64.zip, extract it and launch Succubus-Setup-0.39.0-x64.exe. Windows 10/11 x64 and .NET Framework 4.8 are required. Optional audio/video playback needs VLC 3.0 x64 installed independently from https://www.videolan.org/vlc/.
 
-This installer is unsigned and requires Windows 10 or 11 x64 and .NET Framework 4.8. Check the download digest shown on GitHub. 
+The installer is unsigned. Verify the release digest and do not bypass operating system security warnings.
 
-Use only your own or authorized resources. Original files are preserved, and unavailable formats are not guaranteed to work. No proprietary source code is published.
+## Experimental Linux x86-64 (Wine)
 
-## Experimental Linux x86-64 test package
+The Linux ZIP contains the Windows application, a Bash launcher and README-LINUX.txt. It is not a native Linux binary. Real Wine execution has not yet been verified. Follow the included instructions for a dedicated 64-bit Wine prefix and .NET Framework 4.8. No dependencies are downloaded automatically.
 
-Succubus-0.37.0-Linux-Wine-x64-experimental.zip contains the portable Windows application, a Bash launcher and README-LINUX.txt. This is **not a native Linux binary**. Actual execution through Wine has not been validated; the launcher was syntax-checked and tested with a simulated Wine command. Follow the included instructions to set up Wine and Microsoft .NET Framework 4.8 in a dedicated 64-bit prefix, then run bash ./launch.sh. For audio/video, install Windows VLC 3.0 x64 inside that prefix. No dependencies are downloaded automatically.
-
-Please report the Linux distribution and version of Wine, the step of failure, and the error message. Keep private projects and keys out of issue reports.
+Use Succubus only with your own projects or resources you are authorized to access and recover. Do not share private projects, keys or third-party proprietary assets in issue reports.
 
 ## SHA-256 checksums
 
-- Succubus-0.37.0-Windows-x64.zip: 6bcae1cdc6c5c2a59f8c194f8ae8273dcdf62851702aa4dc94ac2ede3f8c66ca
-- Succubus-0.37.0-Linux-Wine-x64-experimental.zip: 14ce64f6d7d8b819f408a884b6f291effd7364cc2443fd6cc018b5b70699cfa0
+- Succubus-0.39.0-Windows-x64.zip: 7d18b546da958352ff181e67bdda3b9ed24aadb2c23d4ee144af0d75591f4f24
+- Succubus-0.39.0-Linux-Wine-x64-experimental.zip: 5959ac090c75a1b1465faadb461a1e0ea445e0890db61ffc0777f87840c71e85

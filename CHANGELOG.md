@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.39.0 Beta
+
+- Recognize projects inside nested release folders, with bounded, cancellable discovery and a multiple-project selector.
+- Open Theater Mode by double-clicking a compatible gallery item.
+- Save As, Show in folder, Information and Delete actions in Theater Mode and the gallery context menu.
+- Explicit deletion is limited to supported local files and recovered copies, sent to the Windows Recycle Bin with confirmation; original analyzed project files and packages are protected.
+- Retain image zoom, virtual filmstrip, audio/video playback and all nine interface languages.
+
+Windows x64 is the supported beta platform. The Linux Wine package remains experimental and not a native Linux application.
+
 ## 0.37.0 Beta
 
 - Improved project recognition using structural metadata and container signatures; auxiliary files no longer masquerade as whole projects.
