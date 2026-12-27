@@ -15,7 +15,7 @@ The first public beta is distributed through [GitHub Releases](https://github.co
 - Python, Node.js and the Unreal worker are bundled
 - Per-user installation, optional desktop shortcut and uninstaller
 
-The installer is not code-signed. Verify its SHA-256 against the release checksum and do not bypass a security warning. This is a beta: compatibility varies by file format and version.
+The installer is not code-signed. Verify its SHA-256 against the release checksum and do not bypass a security warning. This is a beta: compatibility varies by file format and version. The uninstaller removes the app and its shortcuts and registration, but may leave license files and runtime data in the installation folder. Personal files are preserved.
 
 ## Features
 
@@ -39,3 +39,4 @@ Please report reproducible bugs and suggest improvements in [Issues](https://git
 This repository is for distribution and documentation. Succubus is not an open-source project. Third-party components retain their respective licenses, which are included with the installer. The proprietary application source is not hosted here.
 
 Developed by Dado.
+

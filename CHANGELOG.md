@@ -10,4 +10,5 @@ First public Windows x64 distribution.
 - Local recovery of supported resource formats from authorized projects.
 - Selective recovery, destination shortcuts and preservation of original files.
 
-Known limitations: unsigned installer; format coverage and previews vary between versions; original authorized keys are required where supported; no proprietary codec is bundled. Always preserve your original projects.
+Known limitations: unsigned installer; format coverage and previews vary between versions; original authorized keys are required where supported; no proprietary codec is bundled. The uninstaller may leave license files and runtime data in the installation folder. Always preserve your original projects.
+
